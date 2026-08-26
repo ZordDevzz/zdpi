@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ZDPI.App/ZDPI.App.csproj" />
+    <Project Path="src/ZDPI.Common/ZDPI.Common.csproj" />
+    <Project Path="src/ZDPI.Core/ZDPI.Core.csproj" />
+    <Project Path="src/ZDPI.Service/ZDPI.Service.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ZDPI.Tests/ZDPI.Tests.csproj" />
+  </Folder>
+</Solution>

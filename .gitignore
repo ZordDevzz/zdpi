@@ -1,0 +1,39 @@
+## Build and Publish Outputs
+bin/
+obj/
+publish/
+[Tt]est[Rr]esults/
+*.tmp
+
+## Visual Studio & IDEs
+.vs/
+.idea/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.launchsettings.json
+
+## Crash Dumps & Logs
+*.log
+*.dmp
+*.crash
+
+## Windows & OS Junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+## Package & NuGet Caches
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+## Local App Data / User Config overrides
+appsettings.Development.json
+config.local.json
